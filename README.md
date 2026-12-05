@@ -12,11 +12,12 @@ number an agent quotes should come from a tool call.
 
 | Project | What it is | Live |
 | --- | --- | --- |
-| [**FlowCast**](https://github.com/Sorry4Partying/flowcast) | Agentic volume forecasting and flow optimization. A Grok agent drives per-lane Holt-Winters forecasts and a min-cost-flow LP (OR-Tools GLOP or HiGHS, with capacity duals), runs what-ifs, retrieves from a planning playbook, and serves the same tools over MCP. A 22-case eval suite checks tool use, arguments, grounding and LP invariants. | [dashboard](https://sorry4partying.github.io/flowcast/) |
-| [**SkyForge**](https://github.com/Sorry4Partying/skyforge) | Air network planning. A time-space fleet-assignment MILP with spill, cancellations and hub-gate limits, plus AOG, peak and gate what-ifs, with Grok explaining every trade-off. | [dashboard](https://sorry4partying.github.io/skyforge/) |
+| [**FlowCast**](https://github.com/Sorry4Partying/flowcast) | Agentic volume forecasting and flow optimization for a national air network on real US cargo airports. Three air products (Next-Day, 2-Day, 3-Day) from 0.75M to 3M pieces a day, per-product Holt-Winters forecasts with backtest error bands, and a multi-commodity LP with time commitments, hub sort limits and flex lift (OR-Tools GLOP or HiGHS, with duals). A Grok agent drives the tools, runs peak, flex and hub-weather what-ifs, and serves them over MCP; a 26-case eval suite checks tool use, grounding and LP invariants. | [dashboard](https://sorry4partying.github.io/flowcast/) |
+| [**SkyForge**](https://github.com/Sorry4Partying/skyforge) | Air network planning across the continental US. A time-space fleet-assignment MILP over 258 sections and two super-hubs, with product-aware spill (2-Day Air bumps before Next-Day Air), cancellations and per-hub ramp limits, plus AOG, peak and ramp what-ifs, with Grok explaining every trade-off. | [dashboard](https://sorry4partying.github.io/skyforge/) |
 
-Both run end-to-end offline on synthetic data and switch to Grok when `XAI_API_KEY` is set. Each has
-an animated dashboard on GitHub Pages driven entirely by JSON from real solver runs: packages flowing
+Both run end-to-end offline on synthetic volumes over real public airport data, and switch to Grok
+when `XAI_API_KEY` is set. Each has an animated neon dashboard over a map of the continental United
+States on GitHub Pages, driven entirely by JSON from real solver runs: millions of packages flowing
 on optimized arcs in FlowCast, aircraft flying the assigned fleet plan in SkyForge.
 
 <p>
