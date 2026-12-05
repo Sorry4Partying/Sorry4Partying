@@ -10,17 +10,24 @@ number an agent quotes should come from a tool call.
 
 #### 🔭 Building now
 
-| Project | What it is |
-| --- | --- |
-| [**FlowCast**](https://github.com/Sorry4Partying/flowcast) | Agentic volume forecasting and flow optimization. A Grok agent drives Holt-Winters forecasts and an OR-Tools min-cost-flow LP (with capacity duals), runs what-ifs, retrieves from a planning playbook, and serves the same tools over MCP. |
-| [**SkyForge**](https://github.com/Sorry4Partying/skyforge) | Air network planning. A time-space fleet-assignment MILP with spill, cancellations and hub-gate limits, plus AOG, peak and gate what-ifs, with Grok explaining every trade-off. |
+| Project | What it is | Live |
+| --- | --- | --- |
+| [**FlowCast**](https://github.com/Sorry4Partying/flowcast) | Agentic volume forecasting and flow optimization. A Grok agent drives per-lane Holt-Winters forecasts and a min-cost-flow LP (OR-Tools GLOP or HiGHS, with capacity duals), runs what-ifs, retrieves from a planning playbook, and serves the same tools over MCP. A 22-case eval suite checks tool use, arguments, grounding and LP invariants. | [dashboard](https://sorry4partying.github.io/flowcast/) |
+| [**SkyForge**](https://github.com/Sorry4Partying/skyforge) | Air network planning. A time-space fleet-assignment MILP with spill, cancellations and hub-gate limits, plus AOG, peak and gate what-ifs, with Grok explaining every trade-off. | [dashboard](https://sorry4partying.github.io/skyforge/) |
 
-Both run end-to-end offline on synthetic data and switch to Grok when `XAI_API_KEY` is set.
+Both run end-to-end offline on synthetic data and switch to Grok when `XAI_API_KEY` is set. Each has
+an animated dashboard on GitHub Pages driven entirely by JSON from real solver runs: packages flowing
+on optimized arcs in FlowCast, aircraft flying the assigned fleet plan in SkyForge.
+
+<p>
+<a href="https://sorry4partying.github.io/flowcast/"><img src="https://raw.githubusercontent.com/Sorry4Partying/flowcast/main/docs/img/dashboard.png" width="49%" alt="FlowCast dashboard"></a>
+<a href="https://sorry4partying.github.io/skyforge/"><img src="https://raw.githubusercontent.com/Sorry4Partying/skyforge/main/docs/img/dashboard.png" width="49%" alt="SkyForge dashboard"></a>
+</p>
 
 #### 🧰 Stack
 
-`Python` · `Grok / xAI API` · `tool calling` · `MCP` · `RAG` · `OR-Tools (GLOP, SCIP)` ·
-`statsmodels` · `pandas / NumPy` · `pytest` · `GitHub Actions`
+`Python` · `Grok / xAI API` · `tool calling` · `MCP` · `RAG` · `OR-Tools (GLOP, SCIP)` · `HiGHS` ·
+`statsmodels` · `pandas / NumPy` · `matplotlib` · `canvas / SVG` · `Playwright` · `pytest` · `mypy --strict` · `GitHub Actions`
 
 #### 🧭 Interests
 
