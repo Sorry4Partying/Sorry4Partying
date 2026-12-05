@@ -1,7 +1,7 @@
 ### Hi, I'm Sorry4Partying 👋
 
 I'm an **Air Network Planning, Volume Management & Optimization, and Logistics professional**
-at the largest package delivery and logistics company in the world. I build **agentic AI on Grok**
+at one of the world's largest package delivery and logistics companies. I build **agentic AI on Grok**
 for the problems I know best: forecasting volume, moving it through a network, and deciding where
 capacity should go.
 
