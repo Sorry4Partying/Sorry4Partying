@@ -1,7 +1,8 @@
 ### Hi, I'm Sorry4Partying 👋
 
-I'm a logistics network-planning engineer building **agentic AI on Grok** for
-the problems I know best: forecasting volume, moving it through a network, and deciding where
+I'm an **Air Network Planning, Volume Management & Optimization, and Logistics professional**
+at the largest package delivery and logistics company in the world. I build **agentic AI on Grok**
+for the problems I know best: forecasting volume, moving it through a network, and deciding where
 capacity should go.
 
 My approach is to let solvers do the math and let LLMs do the reasoning and the explaining. Every
